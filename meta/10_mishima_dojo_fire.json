@@ -1,0 +1,24 @@
+{
+  "id": "10_mishima_dojo_fire",
+  "title": "Mishima Dojo -- Burning Courtyard",
+  "category": "Arcade HUD & Stages",
+  "description": "Shoji lattice doors, upturned cedar eaves, swaying lanterns, and rising flames frame two martial artists swaying in tense footsies.",
+  "tags": [
+    "tekken",
+    "stage",
+    "mishima",
+    "dojo",
+    "fire",
+    "shoji",
+    "loop"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/10_mishima_dojo_fire.gif",
+  "ascii": "ascii/10_mishima_dojo_fire.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2900,
+  "size_kb": 2869.9
+}

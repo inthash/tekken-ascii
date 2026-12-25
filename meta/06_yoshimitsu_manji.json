@@ -1,0 +1,23 @@
+{
+  "id": "06_yoshimitsu_manji",
+  "title": "Yoshimitsu \u2014 Manji Blade Spin",
+  "category": "Iconic Fighters",
+  "description": "Cyber-samurai Yoshimitsu crouches in a moonlit bamboo shrine before erupting into a spinning Manji emerald-and-gold blade vortex and teleporting across the courtyard.",
+  "tags": [
+    "yoshimitsu",
+    "manji",
+    "katana",
+    "samurai",
+    "shrine",
+    "tekken"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/06_yoshimitsu_manji.gif",
+  "ascii": "ascii/06_yoshimitsu_manji.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2499,
+  "size_kb": 2981.0
+}

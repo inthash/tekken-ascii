@@ -1,0 +1,23 @@
+{
+  "id": "08_hwoarang_sky_rocket",
+  "title": "Hwoarang \u2014 Flaming Sky Rocket",
+  "category": "Iconic Fighters",
+  "description": "Against a neon twilight Seoul rooftop, Hwoarang springs from his bouncing Taekwondo stance into a blazing aerial flaming crescent Sky Rocket kick with orange-gold-cyan trails, apex HIT! sparks, and acrobatic landing.",
+  "tags": [
+    "hwoarang",
+    "taekwondo",
+    "sky-rocket",
+    "kick",
+    "seoul",
+    "tekken"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/08_hwoarang_sky_rocket.gif",
+  "ascii": "ascii/08_hwoarang_sky_rocket.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2484,
+  "size_kb": 2565.4
+}

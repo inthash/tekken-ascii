@@ -1,0 +1,24 @@
+{
+  "id": "01_tekken_title",
+  "title": "TEKKEN \u2014 Electric Arcade Title",
+  "category": "Mishimas & Icons",
+  "description": "Electric arcade cabinet title screen with crossing stadium floodlights, bold white-to-gold TEKKEN typography, cyan and magenta lightning tears, and blinking PRESS START prompt.",
+  "tags": [
+    "tekken",
+    "title",
+    "arcade",
+    "lightning",
+    "logo",
+    "cyan",
+    "magenta"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/01_tekken_title.gif",
+  "ascii": "ascii/01_tekken_title.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2694,
+  "size_kb": 3243.0
+}

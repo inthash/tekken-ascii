@@ -1,0 +1,23 @@
+{
+  "id": "05_king_jaguar_pose",
+  "title": "King \u2014 Jaguar Mask & Ring",
+  "category": "Iconic Fighters",
+  "description": "Towering pro-wrestler King flexes inside a floodlit Tekken wrestling ring in his iconic golden-spotted jaguar mask, crimson/blue billowing cape, and blue-and-gold trunks, bursting into a golden championship roar under crowd flashes.",
+  "tags": [
+    "king",
+    "jaguar",
+    "wrestler",
+    "ring",
+    "champion",
+    "tekken"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/05_king_jaguar_pose.gif",
+  "ascii": "ascii/05_king_jaguar_pose.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2798,
+  "size_kb": 4102.3
+}

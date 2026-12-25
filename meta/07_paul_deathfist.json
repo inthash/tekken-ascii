@@ -1,0 +1,23 @@
+{
+  "id": "07_paul_deathfist",
+  "title": "Paul Phoenix \u2014 Burning Deathfist",
+  "category": "Iconic Fighters",
+  "description": "Paul Phoenix winds up under his towering blonde flat-top, igniting his black-gloved fist before slamming a catastrophic Phoenix Smasher fireball cone across the screen with hit-stop freeze and SMASH!/K.O.! sparks.",
+  "tags": [
+    "paul",
+    "deathfist",
+    "phoenix",
+    "fireball",
+    "ko",
+    "tekken"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/07_paul_deathfist.gif",
+  "ascii": "ascii/07_paul_deathfist.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2493,
+  "size_kb": 1930.4
+}

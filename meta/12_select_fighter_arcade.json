@@ -1,0 +1,23 @@
+{
+  "id": "12_select_fighter_arcade",
+  "title": "Arcade Character Select",
+  "category": "Arcade HUD & Stages",
+  "description": "Retro CRT Tekken 4x2 character select screen with mini fighter portraits, hopping cyan-gold P1 cursor, live stat preview, and flashing arcade marquee.",
+  "tags": [
+    "tekken",
+    "select",
+    "arcade",
+    "ui",
+    "portraits",
+    "loop"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/12_select_fighter_arcade.gif",
+  "ascii": "ascii/12_select_fighter_arcade.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3000,
+  "size_kb": 2520.8
+}

@@ -1,0 +1,23 @@
+{
+  "id": "03_jin_kazama_laser",
+  "title": "Jin Kazama \u2014 Devil Form",
+  "category": "Mishimas & Icons",
+  "description": "Devil Jin unfurls massive jet-black feathered wings framed by rising crimson-violet aura flames before firing a blazing diagonal Devil Laser beam across the arena floor.",
+  "tags": [
+    "tekken",
+    "jin",
+    "devil_jin",
+    "laser",
+    "wings",
+    "crimson"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/03_jin_kazama_laser.gif",
+  "ascii": "ascii/03_jin_kazama_laser.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2528,
+  "size_kb": 2371.9
+}

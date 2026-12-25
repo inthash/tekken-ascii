@@ -1,0 +1,23 @@
+{
+  "id": "11_volcano_rim_throw",
+  "title": "Volcano Rim -- Mishima Cliff",
+  "category": "Arcade HUD & Stages",
+  "description": "Iconic Mishima cliff-throw finale: on a basalt ledge over churning molten lava, a rival is hurled tumbling into the erupting chasm.",
+  "tags": [
+    "tekken",
+    "volcano",
+    "cliff",
+    "lava",
+    "mishima",
+    "throw"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/11_volcano_rim_throw.gif",
+  "ascii": "ascii/11_volcano_rim_throw.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2800,
+  "size_kb": 1682.6
+}

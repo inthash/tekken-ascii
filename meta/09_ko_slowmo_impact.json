@@ -1,0 +1,24 @@
+{
+  "id": "09_ko_slowmo_impact",
+  "title": "K.O. -- Final Hit Slow-Mo",
+  "category": "Arcade HUD & Stages",
+  "description": "Tekken round-ending climax: electric uppercut lands in slow-mo shockwaves as P2 health drains and K.O. slams.",
+  "tags": [
+    "tekken",
+    "ko",
+    "hud",
+    "slowmo",
+    "kazuya",
+    "jin",
+    "impact"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/09_ko_slowmo_impact.gif",
+  "ascii": "ascii/09_ko_slowmo_impact.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2700,
+  "size_kb": 1888.1
+}
